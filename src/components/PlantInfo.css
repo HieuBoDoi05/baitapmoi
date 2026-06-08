@@ -1,0 +1,79 @@
+/* src/components/PlantInfo.css */
+.plant-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding-top: 8px;
+}
+
+/* Difficulty badge */
+.difficulty-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 14px;
+  width: fit-content;
+}
+
+.difficulty-badge.easy {
+  background: var(--green-badge);
+  color: var(--green-badge-text);
+}
+
+/* Plant name */
+.plant-name {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+
+.plant-scientific {
+  font-size: 16px;
+  font-style: italic;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+/* Tags */
+.plant-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.plant-tag {
+  padding: 5px 14px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  background: var(--bg-white);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.plant-tag:hover {
+  border-color: var(--green-primary);
+  color: var(--green-primary);
+}
+
+/* Description */
+.plant-description {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #374151;
+  margin-bottom: 24px;
+}
+
+/* Care grid */
+.care-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
